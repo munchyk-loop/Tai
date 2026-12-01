@@ -17,6 +17,9 @@ BUNDLE_IDENTIFIER = org.nightscout.$(DEVELOPMENT_TEAM).tai
 // to build with GitHub actions and to work with xDrip4iOS
 TAI_APP_GROUP_ID = group.org.nightscout.$(DEVELOPMENT_TEAM).tai.tai-app-group
 
+// Compatibility alias for upstream Trio target settings.
+TRIO_APP_GROUP_ID = $(TAI_APP_GROUP_ID)
+
 // The developers set the version numbers, please leave them alone
 APP_VERSION = 1.0.2
 APP_DEV_VERSION = 1.0.2.91
